@@ -1,0 +1,5 @@
+# TLC files
+states/
+*TTrace*.tla
+*TTrace*.bin
+
